@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="logo.png" width="128" alt="FLPicker logo">
-</p>
-
 <h1 align="center">FLPicker</h1>
 
 <p align="center">Pick the right cruising altitude in seconds. Made for VATSIM controllers and pilots.</p>
